@@ -1,0 +1,8 @@
+{
+  "name": "tiger-leaders",
+  "description": "Tiger Intelligence for Leaders and Executives. Helps identify who actually keeps your organization running (tiger teams) and audit whether your metrics and dashboards measure reality or generate confident-looking noise.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tiger Intelligence"
+  }
+}

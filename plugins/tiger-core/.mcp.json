@@ -1,0 +1,80 @@
+{
+  "__comment": "Tiger Intelligence Data Integration Layer - Configure credentials for each service you want to use",
+
+  "github": {
+    "__doc": "Official GitHub MCP Server - Analyzes commits, PRs, code ownership, incident response patterns",
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-github"],
+    "env": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+    }
+  },
+
+  "slack": {
+    "__doc": "Official Slack MCP Server - Analyzes @mentions, DMs during crises, channel activity",
+    "command": "npx",
+    "args": ["-y", "@anthropic/mcp-server-slack"],
+    "env": {
+      "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}",
+      "SLACK_TEAM_ID": "${SLACK_TEAM_ID}"
+    }
+  },
+
+  "jira": {
+    "__doc": "Atlassian MCP Server - Analyzes issue assignments, escalations, sprint patterns",
+    "command": "npx",
+    "args": ["-y", "mcp-atlassian"],
+    "env": {
+      "ATLASSIAN_URL": "${JIRA_URL}",
+      "ATLASSIAN_EMAIL": "${JIRA_EMAIL}",
+      "ATLASSIAN_API_TOKEN": "${JIRA_API_TOKEN}"
+    }
+  },
+
+  "linear": {
+    "__doc": "Official Linear MCP Server - Analyzes issue tracking, velocity, assignments",
+    "type": "sse",
+    "url": "https://mcp.linear.app/sse",
+    "headers": {
+      "Authorization": "Bearer ${LINEAR_API_KEY}"
+    }
+  },
+
+  "notion": {
+    "__doc": "Official Notion MCP Server - Analyzes documentation ownership, wiki contributions",
+    "command": "npx",
+    "args": ["-y", "@notionhq/notion-mcp-server"],
+    "env": {
+      "NOTION_API_KEY": "${NOTION_API_KEY}"
+    }
+  },
+
+  "pagerduty": {
+    "__doc": "Official PagerDuty MCP Server - Analyzes on-call patterns, incident response, escalations",
+    "command": "npx",
+    "args": ["-y", "@pagerduty/mcp-server"],
+    "env": {
+      "PAGERDUTY_API_TOKEN": "${PAGERDUTY_API_TOKEN}"
+    }
+  },
+
+  "google-drive": {
+    "__doc": "Google Drive MCP Server - Analyzes document collaboration, ownership patterns",
+    "command": "npx",
+    "args": ["-y", "@anthropic/mcp-server-gdrive"],
+    "env": {
+      "GOOGLE_APPLICATION_CREDENTIALS": "${GOOGLE_CREDENTIALS_PATH}"
+    }
+  },
+
+  "google-calendar": {
+    "__doc": "Google Calendar MCP Server - Analyzes meeting patterns, 1:1s, war rooms",
+    "command": "npx",
+    "args": ["-y", "@cocal/google-calendar-mcp"],
+    "env": {
+      "GOOGLE_CLIENT_ID": "${GOOGLE_CLIENT_ID}",
+      "GOOGLE_CLIENT_SECRET": "${GOOGLE_CLIENT_SECRET}",
+      "GOOGLE_REFRESH_TOKEN": "${GOOGLE_REFRESH_TOKEN}"
+    }
+  }
+}

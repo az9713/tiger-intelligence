@@ -1,0 +1,8 @@
+{
+  "name": "tiger-core",
+  "description": "Shared data integrations for Tiger Intelligence. Provides MCP server connections to GitHub, Slack, Jira, Linear, Notion, PagerDuty, Google Docs, and Calendar for analyzing tiger team patterns across your organization.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tiger Intelligence"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "tiger-intelligence",
+  "owner": {
+    "name": "Tiger Intelligence",
+    "url": "https://github.com/tiger-intelligence/tiger-intelligence"
+  },
+  "metadata": {
+    "description": "Identify and protect the tiger teams that actually run your organization. Based on Nate Jones' framework for making messy work legible without killing what made it valuable.",
+    "version": "1.0.0",
+    "keywords": ["tiger-teams", "visibility", "legibility", "organization", "productivity"]
+  },
+  "plugins": [
+    {
+      "name": "tiger-core",
+      "source": "./plugins/tiger-core",
+      "description": "Shared data integrations for Tiger Intelligence - connects to GitHub, Slack, Jira, Linear, Notion, PagerDuty, Google Docs, and Calendar",
+      "version": "1.0.0",
+      "author": {
+        "name": "Tiger Intelligence"
+      }
+    },
+    {
+      "name": "tiger-ics",
+      "source": "./plugins/tiger-ics",
+      "description": "For ICs: Discover if you're a tiger team member and make invisible work visible",
+      "version": "1.0.0",
+      "author": {
+        "name": "Tiger Intelligence"
+      }
+    },
+    {
+      "name": "tiger-leaders",
+      "source": "./plugins/tiger-leaders",
+      "description": "For leaders: Identify tiger teams in your organization and audit your metrics for reality vs noise",
+      "version": "1.0.0",
+      "author": {
+        "name": "Tiger Intelligence"
+      }
+    },
+    {
+      "name": "tiger-leads",
+      "source": "./plugins/tiger-leads",
+      "description": "For PMs and team leads: Map dependencies on key people and monitor tiger team health",
+      "version": "1.0.0",
+      "author": {
+        "name": "Tiger Intelligence"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "tiger-leads",
+  "description": "Tiger Intelligence for PMs and Team Leads. Helps map roadmap dependencies on key people and monitor tiger team health to prevent burnout and knowledge loss.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tiger Intelligence"
+  }
+}

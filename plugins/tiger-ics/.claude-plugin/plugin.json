@@ -1,0 +1,8 @@
+{
+  "name": "tiger-ics",
+  "description": "Tiger Intelligence for Individual Contributors. Helps ICs discover if they're carrying hidden organizational load and make invisible valuable work visible without becoming a self-promoter.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tiger Intelligence"
+  }
+}
