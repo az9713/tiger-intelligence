@@ -142,6 +142,8 @@ What do you actually spend your time on in a typical week -
 not your job title, the actual work?
 ```
 
+> **See a real conversation**: [Full test run transcript](https://gisthost.github.io/?bda76c838b3cb0786333867f96bd0a52/index.html) | [Annotated analysis](examples/test-runs/am-i-a-tiger-test-run.md)
+
 ### Tiger Team Identifier
 
 ```

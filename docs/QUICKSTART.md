@@ -60,6 +60,8 @@ claude --plugin-dir ./plugins/tiger-core --plugin-dir ./plugins/tiger-ics
 
 Let's get you a quick win in under 5 minutes.
 
+> **See a real example**: View an [actual test run transcript](https://gisthost.github.io/?bda76c838b3cb0786333867f96bd0a52/index.html) or read the [annotated test run](../examples/test-runs/am-i-a-tiger-test-run.md).
+
 ### Step 1: Start Claude with Tiger Intelligence
 
 ```bash
